@@ -10,7 +10,7 @@ const RUTAS_APP = {
   registerCompany: "/register/company",
   registerApplicant: "/register/applicant",
 };
-const VIDEO_URL = ""; // ej. "https://www.youtube.com/watch?v=XXXX"
+const VIDEO_URL = "https://www.youtube.com/watch?v=DUeBHJMCcPU";
 
 // Factores de sostenibilidad (los mismos que usa el backend)
 const KM_POR_TRAMO = 12;
