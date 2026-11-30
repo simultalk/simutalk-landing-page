@@ -126,7 +126,7 @@ const TEXTOS = {
     "price.p3l4": "Soporte prioritario",
     "price.p3cta": "Elegir Consultora",
 
-    "video.title": "Mira SimuTalk en dos minutos",
+    "video.title": "Mira SimuTalk en acción",
     "video.lead": "Un recorrido por el producto, de la vacante al ranking.",
     "video.cta": "Ver el video",
 
@@ -322,7 +322,7 @@ const TEXTOS = {
     "price.p3l4": "Priority support",
     "price.p3cta": "Choose Recruiting firm",
 
-    "video.title": "See SimuTalk in two minutes",
+    "video.title": "See SimuTalk in action",
     "video.lead": "A tour of the product, from job opening to ranking.",
     "video.cta": "Watch the video",
 
